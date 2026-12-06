@@ -9,7 +9,7 @@ An interactive 3D thermal simulation, technical feasibility report, and presenta
 ---
 
 ## 🎥 Simulation Walkthrough Video
-https://github.com/ashirvadkumar48/Underwater-AI-data-centers/blob/main/Underwater_AI_Data_Centre_Working_Model%20vedio.mp4
+ https://youtu.be/AsZHqlEEM2o
  
 ---
 
